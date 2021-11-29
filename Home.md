@@ -11,9 +11,9 @@ My application gives the possibility for customers with a illustration project t
 Détailler le "qui", les différents rôles (nom du rôle et phrase de description)<br>
 ex -> Administrateur : un rôle qui permet de tout faire dans l'application, comme éditer, modifier et supprimer n'importe quelle donnée.<br>
 Three different kind of users :
-  * Administrator :
-  * Artist :
-  * Client :
+  * Administrator : this user has the ability to access, update and delete every informations.
+  * Artist : this user gives informations about what kind of illustrations he makes so he can appear as a search result.
+  * Client : this user can search for illustrators by defining what kind of project they want to make carried out.
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le Dashboard du Repository.
