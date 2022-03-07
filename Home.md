@@ -49,3 +49,6 @@ Deux types d'utilisateurs (omission de l'Admin) :
     Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux fonctionnalités spécifiques
 
 
+## Cas d'utilisation
+    Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+    Diagramme(s) UML
