@@ -28,6 +28,7 @@ Deux types d'utilisateurs (omission de l'Admin) :
 Étude comparative
 <br>
   Il existe des site d'annuaires d'illustrateurs à destination des professionnels ( ex : https://graphiste.com/, https://www.trouver-un-illustrateur.com).
+<br>
   Sur les réseaux sociaux et sites communautaires, de manière plus officieuse, beaucoup d'illustrateurs professionnels ou amateurs prennent des requêtes de la part de leur followers.
 <br>
   La tendance a fortement augmenté pendant le confinement de 2020, en particulier sur la plateforme de streaming Twitch, où les illustrateurs réalisaient en direct les requêtes issues de divers endroits (site perso, Instagram, Deviant Art, ou même Etsy)
