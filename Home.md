@@ -57,3 +57,29 @@ Personae :
 
     Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
     Diagramme(s) UML
+
+## Zoning
+
+    Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+    Zoning des pages
+
+## Wireframes
+
+    Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+    Wireframes des pages
+
+## Site map
+
+  Cartographie des pages du site web en termes d'écrans (navigation à travers le site)
+
+    Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+    Représentation graphique des enchaînements de l'ensemble des écrans de l'application
+    Indication du parcours des utilisateurs d'un écran à l'autre (Autres représentations : fichier sitemap.xml, page "Plan du site")
+
+## Charte graphique
+
+    Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
+    Typographie : choix des polices, et de leurs variantes (italic, bold-bolder...)
+    Codes couleurs : ne pas choisir trop de couleurs, faire un choix de palette en rapport avec le public visé, veiller aux ratios de contrastes
+    Iconographie : icônes, images (Creative Commons - libres de droit)
+    Représentation sous forme de tableau ou d'image
