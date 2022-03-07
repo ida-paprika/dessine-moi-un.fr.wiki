@@ -53,7 +53,7 @@ Personae :
   Diagramme UML permettant de représenter visuellement les interactions entre le système et ses différents acteurs.
   Associé au cahier des charges, il offre une vue des besoins des utilisateurs et des fonctionnalités qui leurs sont associées.
   Chaque cas d'utilisation, représenté par une ellipse, représente une action exécutée par l'utilisateur.
-  Des associations entre cas d'utilisation permettent de faire figurer les dépendances existant entre certaines actions.
+  Des associations entre cas d'utilisation permettent d'indiquer les conditions d'exécution de certaines actions.
 
     Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
     Diagramme(s) UML
