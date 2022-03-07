@@ -41,18 +41,19 @@ Public visé :
   * Illustrateurs proposant la réalisation d'illustrations sur un sujet donné
   * Personnes souhaitant faire réaliser un projet d'illustration d'art (dans un but non professionnel)
 
-Deux types d'utilisateurs (omission de l'Admin) :
-  * Artist : cet utilisateur créé sa galerie et renseigne les types d'illustrations qu'il pratique, afin d'apparaître dans les résultats de recherche.
+Types d'utilisateurs (omission de l'Admin) :
+  * Visiteur : utilisateur non connecté, peut effectuer une recherche et consulter la liste des artistes.
+  * Artiste : cet utilisateur créé sa galerie et renseigne les types d'illustrations qu'il pratique, afin d'apparaître dans les résultats de recherche.
   * Client : cet utilisateur peut effectuer une recherche d'illustrateurs en définissant le type de projet qu'il souhaite faire réaliser.
 
 Personae :
 [Louise Stravinsky - Artiste] / [John Doe - Client]
-    Identifier les acteurs et leurs champs d'action
-
-    Visiteur / anonyme / internaute : identifier les utilisateurs non authentifiés
-    Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux fonctionnalités spécifiques
-
 
 ## Cas d'utilisation
+  Diagramme UML permettant de représenter visuellement les interactions entre le système et ses différents acteurs.
+  Associé au cahier des charges, il offre une vue des besoins des utilisateurs et des fonctionnalités qui leurs sont associées.
+  Chaque cas d'utilisation, représenté par une ellipse, représente une action exécutée par l'utilisateur.
+  Des associations entre cas d'utilisation permettent de faire figurer les dépendances existant entre certaines actions.
+
     Paragraphe d'explication (c'est quoi, à quoi ça sert, logique dans la succession des étapes de conception)
     Diagramme(s) UML
