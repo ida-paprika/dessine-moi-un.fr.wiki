@@ -23,4 +23,23 @@ Deux types d'utilisateurs (omission de l'Admin) :
     - définition de la deadline
     - soumission du projet à un ou plusieurs artistes du résultat de recherche
 
+## Benchmark, étude de la concurrence
+
+Étude comparative
+<br>
+  Il existe des site d'annuaires d'illustrateurs à destination des professionnels ( ex : https://graphiste.com/, https://www.trouver-un-illustrateur.com).
+  Sur les réseaux sociaux et sites communautaires, de manière plus officieuse, beaucoup d'illustrateurs professionnels ou amateurs prennent des requêtes de la part de leur followers.
+<br>
+  La tendance a fortement augmenté pendant le confinement de 2020, en particulier sur la plateforme de streaming Twitch, où les illustrateurs réalisaient en direct les requêtes issues de divers endroits (site perso, Instagram, Deviant Art, ou même Etsy)
+<br>
+  Chez les illustrateurs, le sujet de la difficulté d'estimer le prix de son travail, et de s'en sentir légitime, revient régulièrement, autant que la tendance du public à la mésestimation du coût d'une œuvre graphique.
+<br>
+  L'application "dessine-moi-un.fr" propose de centraliser les requêtes, tout en indiquant un plancher de tarif minimum en fonction du type de projet, personnalisable par l'artiste, dont le client aura connaissance dès le début du processus de requête.
+  
+  
+    S'intéresser à l'existant
+    Essayer de faire mieux / plus performant / moins cher / plus accessible / de proposer des fonctionnalités absentes des concurrents
+    Donner des idées de fonctionnalités, de chartes graphiques
+    Existant = source d'inspiration pour tout le chef d'oeuvre
+    S'informer, synthétiser, conclusion, représentation (tableau, graphique)
 
