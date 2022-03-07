@@ -8,11 +8,19 @@ On social networks such as Deviant Art or Instagram, many illustrators offer to 
 My application gives the possibility for customers with a illustration project to find an artist by defining what their project is. They will be given an idea of the minimum price such an illustration will cost along with a list of illustrators, preventing them from being put in a position where they would be tempted to sell off their art.
 
 ## Les utilisateurs de mon application
-Three different kind of users :
-  * Administrator : this user has the ability to access, update and delete every informations.
-  * Artist : this user gives informations about what kind of illustrations he makes so he can appear as a search result.
-  * Client : this user can search for illustrators by defining what kind of project they want to make carried out.
+Deux types d'utilisateurs (omission de l'Admin) :
+  * Artist : cet utilisateur créé sa galerie et renseigne les types d'illustrations qu'il pratique, afin d'apparaître dans les résultats de recherche.
+  * Client : cet utilisateur peut effectuer une recherche d'illustrateurs en définissant le type de projet qu'il souhaite faire réaliser.
 
 ## Identifier les principales fonctionnalités
-A ajouter dans le Dashboard du Repository.
+  * Création de compte “Client” ou “Artiste”, connexion
+  * Artiste : 
+    - création de sa galerie d’illustrations
+    - définition de ses médiums, formats et surfaces pratiqués
+    - gestion des commissions
+  * Client - recherche d’artistes :
+    - définition du type de projet
+    - définition de la deadline
+    - soumission du projet à un ou plusieurs artistes du résultat de recherche
+
 
