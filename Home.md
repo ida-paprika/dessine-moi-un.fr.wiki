@@ -43,7 +43,7 @@ Deux types d'utilisateurs (omission de l'Admin) :
 
 ## Public, types d'utilisateurs, personae
 
-Identifier les acteurs et leurs champs d'action
+    Identifier les acteurs et leurs champs d'action
 
     Visiteur / anonyme / internaute : identifier les utilisateurs non authentifiés
     Rôles : définition des différents types d'utilisateurs selon les besoins, et les accès aux fonctionnalités spécifiques
