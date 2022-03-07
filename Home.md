@@ -7,11 +7,6 @@ On social networks such as Deviant Art or Instagram, many illustrators offer to 
 <br>
 My application gives the possibility for customers with a illustration project to find an artist by defining what their project is. They will be given an idea of the minimum price such an illustration will cost along with a list of illustrators, preventing them from being put in a position where they would be tempted to sell off their art.
 
-## Les utilisateurs de mon application
-Deux types d'utilisateurs (omission de l'Admin) :
-  * Artist : cet utilisateur créé sa galerie et renseigne les types d'illustrations qu'il pratique, afin d'apparaître dans les résultats de recherche.
-  * Client : cet utilisateur peut effectuer une recherche d'illustrateurs en définissant le type de projet qu'il souhaite faire réaliser.
-
 ## Identifier les principales fonctionnalités
   * Création de compte “Client” ou “Artiste”, connexion
   * Artiste : 
@@ -42,7 +37,16 @@ Deux types d'utilisateurs (omission de l'Admin) :
     S'informer, synthétiser, conclusion, représentation (tableau, graphique)
 
 ## Public, types d'utilisateurs, personae
+Public visé :
+  * Illustrateurs proposant la réalisation d'illustrations sur un sujet donné
+  * Personnes souhaitant faire réaliser un projet d'illustration d'art (dans un but non professionnel)
 
+Deux types d'utilisateurs (omission de l'Admin) :
+  * Artist : cet utilisateur créé sa galerie et renseigne les types d'illustrations qu'il pratique, afin d'apparaître dans les résultats de recherche.
+  * Client : cet utilisateur peut effectuer une recherche d'illustrateurs en définissant le type de projet qu'il souhaite faire réaliser.
+
+Personae :
+[Louise Stravinsky - Artiste] / [John Doe - Client]
     Identifier les acteurs et leurs champs d'action
 
     Visiteur / anonyme / internaute : identifier les utilisateurs non authentifiés
