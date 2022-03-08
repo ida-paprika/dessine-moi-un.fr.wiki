@@ -5,7 +5,7 @@ On websites dedicated to linking artists and customers, artists are poorly valor
 <br>
 On social networks such as Deviant Art or Instagram, many illustrators offer to take "commissions" from their followers (requests of drawing on a given subject).
 <br>
-My application gives the possibility for customers with a illustration project to find an artist by defining what their project is. They will be given an idea of the minimum price such an illustration will cost along with a list of illustrators, preventing them from being put in a position where they would be tempted to sell off their art.
+My application gives the possibility for customers with an illustration project to find an artist by defining what their project is. They will be given an idea of the minimum price such an illustration will cost along with a list of illustrators, preventing them from being put in a position where they would be tempted to sell off their art.
 
 ## Identifier les principales fonctionnalités
   * Création de compte “Client” ou “Artiste”, connexion
